@@ -1,0 +1,1 @@
+version control is essential in software development because it tracks every change made to code and documentation overtime , allows developers to work safely on separate branches without distrupting the main codebase , make collabration and reviewing changes easier , and lets team revert to earlier stable versions if an issue occurs . 
